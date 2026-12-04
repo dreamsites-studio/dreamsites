@@ -3002,3 +3002,24 @@ body::after {
         0 0 18px rgba(212, 175, 55, .65),
         0 0 35px rgba(212, 175, 55, .3);
 }
+/* INSTAGRAM — DREAMSITES */
+
+.instagram-link {
+    color: #d8caff;
+    transition: color 0.3s ease;
+}
+
+.instagram-link:hover {
+    color: #20C9D8;
+}
+
+.footer-instagram {
+    color: #d8caff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.footer-instagram:hover {
+    color: #20C9D8;
+}
