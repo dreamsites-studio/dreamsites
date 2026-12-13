@@ -4,13 +4,13 @@
 ========================= */
 
 :root {
-    --background: #0B1020;
-    --surface: #11182B;
-    --primary: #6D5DFB;
-    --cyan: #20C9D8;
-    --text: #F4F6FF;
-    --muted: #AAB4D0;
-    --border: rgba(255,255,255,0.09);
+    --background: #151715;
+    --surface: #252A25;
+    --primary: #C5F467;
+    --cyan: #C5F467;
+    --text: #E8E9DF;
+    --muted: #92988D;
+    --border: rgba(232, 233, 223, 0.12);
 }
 
 * {
@@ -3022,4 +3022,355 @@ body::after {
 
 .footer-instagram:hover {
     color: #20C9D8;
+}
+
+
+/* =========================================
+   DREAMSITES — OBSIDIAN & LIME
+   NUEVA IDENTIDAD VISUAL
+========================================= */
+
+/* Fondos y textos */
+body,
+.faq {
+    background: #151715;
+    color: #E8E9DF;
+}
+
+.services,
+.about,
+.pricing-section {
+    background: #1B201B;
+}
+
+.service-card,
+.pricing-card,
+.testimonial-card,
+.faq-item,
+.visual-card {
+    background: #252A25;
+    border-color: rgba(232, 233, 223, 0.12);
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(21, 23, 21, 0.94);
+    border-color: rgba(232, 233, 223, 0.12);
+}
+
+.nav-links,
+.nav-links a {
+    color: #92988D;
+}
+
+.nav-links a:hover {
+    color: #C5F467;
+}
+
+.nav-button:hover {
+    background: #C5F467;
+    color: #151715;
+    border-color: #C5F467;
+}
+
+/* Logo y acentos */
+.logo-icon {
+    color: #151715;
+    background: #C5F467;
+    border-color: #C5F467;
+    box-shadow: 0 0 18px rgba(197, 244, 103, 0.16);
+}
+
+.logo-word {
+    background: linear-gradient(100deg, #E8E9DF, #C5F467);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.hero h1 span,
+.gradient-text,
+.about h2 span,
+.contact h2 span,
+.contact-content h2 span,
+.testimonials-heading h2 span,
+.faq-heading h2 span {
+    background: linear-gradient(100deg, #E8E9DF, #C5F467);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Hero */
+.hero-glow {
+    background: #C5F467;
+    opacity: 0.10;
+}
+
+.hero-label {
+    background: rgba(197, 244, 103, 0.08);
+    border-color: rgba(197, 244, 103, 0.25);
+}
+
+.status-dot {
+    background: #C5F467;
+    box-shadow: 0 0 12px rgba(197, 244, 103, 0.5);
+}
+
+.hero-trust span,
+.section-heading > span,
+.about-content > span,
+.contact-content > span,
+.service-icon {
+    color: #C5F467;
+}
+
+/* Botones */
+.primary-button,
+.pricing-button,
+.portfolio-overlay span {
+    background: #C5F467;
+    color: #151715;
+    box-shadow: 0 8px 25px rgba(197, 244, 103, 0.12);
+}
+
+.primary-button:hover,
+.pricing-button:hover {
+    background: #D5FF83;
+    color: #151715;
+    box-shadow: 0 12px 30px rgba(197, 244, 103, 0.2);
+}
+
+.secondary-button:hover {
+    border-color: #C5F467;
+    background: rgba(197, 244, 103, 0.08);
+}
+
+/* Tarjetas */
+.service-card:hover,
+.pricing-card:hover,
+.testimonial-card:hover,
+.faq-item[open],
+.faq-item:hover {
+    border-color: #C5F467;
+}
+
+.service-card::before {
+    background: radial-gradient(
+        circle,
+        rgba(197, 244, 103, 0.13),
+        transparent 70%
+    );
+}
+
+/* Precios */
+.pricing-section .section-tag,
+.pricing-label,
+.pricing-price span,
+.pricing-badge {
+    color: #C5F467;
+}
+
+.pricing-card.featured {
+    background: linear-gradient(145deg, #303A29, #252A25);
+    border-color: #C5F467;
+}
+
+.pricing-badge {
+    background: #C5F467;
+    color: #151715;
+}
+
+/* Portafolio */
+.demo-label {
+    background: rgba(21, 23, 21, 0.9);
+    border-color: rgba(197, 244, 103, 0.5);
+    color: #C5F467;
+}
+
+.portfolio-image {
+    background: #252A25;
+}
+
+.portfolio-overlay {
+    background: rgba(21, 23, 21, 0.72);
+}
+
+.portfolio-category {
+    color: #C5F467;
+}
+
+/* Formularios */
+.contact-form,
+.project-form {
+    background: #252A25;
+    border-color: rgba(232, 233, 223, 0.12);
+}
+
+.contact-form label,
+.project-form label,
+.form-group label {
+    color: #E8E9DF;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea,
+.project-form input,
+.project-form select,
+.project-form textarea,
+.form-group input,
+.form-group select,
+.form-group textarea {
+    background: #151715;
+    color: #E8E9DF;
+    border-color: rgba(232, 233, 223, 0.16);
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus,
+.project-form input:focus,
+.project-form select:focus,
+.project-form textarea:focus,
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #C5F467;
+    box-shadow: 0 0 0 3px rgba(197, 244, 103, 0.12);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder,
+.project-form input::placeholder,
+.project-form textarea::placeholder {
+    color: #92988D;
+}
+
+.contact-form select option {
+    background: #252A25;
+    color: #E8E9DF;
+}
+
+.form-section-title span {
+    color: #C5F467;
+    background: rgba(197, 244, 103, 0.09);
+}
+
+/* Testimonios */
+.testimonials {
+    background: #1B201B;
+}
+
+.testimonials-heading > span,
+.testimonial-stars {
+    color: #C5F467;
+}
+
+.testimonial-avatar {
+    background: #C5F467;
+    color: #151715;
+}
+
+.testimonial-card > p {
+    color: #E8E9DF;
+}
+
+/* Preguntas frecuentes */
+.faq-item summary {
+    color: #E8E9DF;
+}
+
+.faq-item summary::after {
+    color: #C5F467;
+}
+
+/* Contacto */
+.contact {
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(197, 244, 103, 0.09),
+            transparent 35%
+        ),
+        #151715;
+}
+
+/* Efectos y sombras */
+@media (hover: hover) and (pointer: fine) {
+    .service-card:hover,
+    .project-card:hover,
+    .pricing-card:hover,
+    .testimonial-card:hover,
+    .faq-item:hover {
+        border-color: rgba(197, 244, 103, 0.65);
+        box-shadow: 0 10px 35px rgba(197, 244, 103, 0.08);
+    }
+}
+
+/* WhatsApp: conservar su identidad verde */
+.whatsapp-float {
+    background: #25D366 !important;
+    color: #151715 !important;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.16);
+}
+
+.whatsapp-float::before {
+    background: #20B858;
+}
+
+.whatsapp-float:hover {
+    color: #151715 !important;
+}
+
+/* Eliminar los antiguos adornos dorados */
+body::before,
+body::after {
+    content: none !important;
+}
+
+/* Sección navideña: conservarla, pero adaptarla */
+.christmas-section {
+    background:
+        radial-gradient(
+            ellipse at 78% 50%,
+            rgba(197, 244, 103, 0.08),
+            transparent 38%
+        ),
+        #151715;
+    border-color: rgba(197, 244, 103, 0.18);
+}
+
+.christmas-label,
+.christmas-text h2 span,
+.christmas-star,
+.christmas-year,
+.christmas-edition {
+    color: #C5F467;
+}
+
+.christmas-button {
+    background: #C5F467;
+    color: #151715;
+    border-color: #C5F467;
+}
+
+.christmas-decoration {
+    border-color: rgba(197, 244, 103, 0.2);
+}
+
+/* Footer */
+.footer {
+    background: #151715;
+    border-color: rgba(232, 233, 223, 0.12);
+}
+
+.footer-instagram,
+.instagram-link {
+    color: #C5F467;
+}
+
+.footer-instagram:hover,
+.instagram-link:hover {
+    color: #E8E9DF;
 }
